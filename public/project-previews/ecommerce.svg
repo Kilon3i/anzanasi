@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+  <rect width="1600" height="900" fill="#F5F1E8"/>
+  <rect x="0" y="0" width="1600" height="72" fill="#173B35"/>
+  <circle cx="48" cy="36" r="12" fill="#E7B65C"/><circle cx="84" cy="36" r="12" fill="#D77C5A"/><circle cx="120" cy="36" r="12" fill="#81AA89"/>
+  <rect x="400" y="24" width="800" height="24" rx="12" fill="#31574F"/>
+  <text x="112" y="158" fill="#173B35" font-family="Arial,sans-serif" font-size="30" font-weight="700">KILIMA MARKET</text>
+  <text x="790" y="158" fill="#53635C" font-family="Arial,sans-serif" font-size="19">Shop  New arrivals  Our story</text>
+  <rect x="0" y="192" width="1600" height="370" fill="#E4E9D9"/>
+  <text x="112" y="330" fill="#173B35" font-family="Arial,sans-serif" font-size="64" font-weight="700">Made close.</text>
+  <text x="112" y="405" fill="#173B35" font-family="Arial,sans-serif" font-size="64" font-weight="700">Delivered everywhere.</text>
+  <text x="112" y="457" fill="#53635C" font-family="Arial,sans-serif" font-size="22">Thoughtful goods from makers across Kenya.</text>
+  <rect x="112" y="488" width="190" height="52" rx="6" fill="#D78254"/><text x="148" y="521" fill="#fff" font-family="Arial,sans-serif" font-size="18" font-weight="700">Browse the shop</text>
+  <path d="M1020 242h380v270h-380z" fill="#C6D1B5"/><path d="M1090 443c45-115 98-154 159-117 42 25 65 78 102 117v69h-261z" fill="#668A70"/><circle cx="1228" cy="321" r="57" fill="#E2B965"/><path d="M1060 470h304" stroke="#173B35" stroke-width="9"/>
+  <text x="112" y="638" fill="#173B35" font-family="Arial,sans-serif" font-size="28" font-weight="700">Picked for you</text>
+  <g><rect x="112" y="676" width="310" height="176" rx="8" fill="#D7DFCF"/><rect x="444" y="676" width="310" height="176" rx="8" fill="#EAD8C7"/><rect x="776" y="676" width="310" height="176" rx="8" fill="#DCE5E4"/><rect x="1108" y="676" width="310" height="176" rx="8" fill="#E7DFC6"/></g>
+  <g fill="#173B35" font-family="Arial,sans-serif" font-size="18" font-weight="700"><text x="132" y="820">Handwoven basket</text><text x="464" y="820">Everyday ceramics</text><text x="796" y="820">Coastal linen</text><text x="1128" y="820">Natural skincare</text></g>
+</svg>

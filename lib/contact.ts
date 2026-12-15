@@ -1,4 +1,4 @@
-export const CONTACT_EMAIL = 'hello@anzanasi.com'
+export const CONTACT_EMAIL = 'info@anzanasi.co.ke'
 export const CONTACT_PHONE = '+254701256008'
 export const WHATSAPP_PHONE = '254701256008'
 

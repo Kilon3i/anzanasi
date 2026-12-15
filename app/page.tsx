@@ -60,7 +60,7 @@ export default function Home() {
                   <ArrowRight className="w-5 h-5" />
                 </ScrollButton>
                 <ScrollButton
-                  sectionId="projects"
+                  sectionId="demos"
                   variant="outline"
                   className="border-foreground/20 hover:border-blue-500 hover:bg-blue-500/5 hover:scale-[1.02] active:scale-[0.98] transition-all px-8 py-6 text-lg"
                 >
@@ -159,6 +159,48 @@ export default function Home() {
                   />
                 </TiltCard>
               </Reveal>
+            </div>
+          </div>
+        </section>
+
+        {/* Interactive Demos Section */}
+        <section id="demos" className="border-y border-border/50 bg-gradient-to-br from-blue-500/5 via-transparent to-cyan-500/10 px-4 py-20">
+          <div className="mx-auto max-w-6xl">
+            <Reveal>
+              <div className="mb-10 flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
+                <div>
+                  <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-blue-600 dark:text-cyan-300">Try it yourself</p>
+                  <h2 className="text-4xl font-bold tracking-tight md:text-5xl">Explore our demos</h2>
+                  <p className="mt-3 max-w-2xl text-lg text-foreground/70">Click through interactive examples of the digital tools we build for growing businesses.</p>
+                </div>
+                <Link href="/demos" className="inline-flex items-center gap-2 font-semibold text-blue-700 transition hover:gap-3 dark:text-cyan-300">View all demos <ArrowRight className="size-4" /></Link>
+              </div>
+            </Reveal>
+            <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+              <article className="group relative overflow-hidden rounded-3xl border border-border bg-card p-7 shadow-sm transition hover:-translate-y-1 hover:border-blue-500/50 hover:shadow-xl sm:p-9">
+                <div className="absolute -right-8 -top-8 size-48 rounded-full bg-emerald-500/10 blur-2xl transition group-hover:bg-emerald-500/20" />
+                <p className="relative text-sm font-semibold text-emerald-700 dark:text-emerald-300">ECOMMERCE PLATFORMS</p>
+                <h3 className="relative mt-3 text-2xl font-bold">Two live online stores.</h3>
+                <p className="relative mt-2 max-w-md text-foreground/70">Explore the KejaFit and Classic Auto Spares shopping experiences.</p>
+                <div className="relative mt-7 flex flex-wrap gap-2">
+                  <a href="https://kejafit.com" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full bg-emerald-700 px-4 py-2.5 text-sm font-semibold text-white">KejaFit <ArrowRight className="size-4" /></a>
+                  <a href="https://classicautospares.co.ke" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-border px-4 py-2.5 text-sm font-semibold">Classic Auto Spares <ArrowRight className="size-4" /></a>
+                </div>
+              </article>
+              <Link href="/demos/pos" className="group relative overflow-hidden rounded-3xl border border-border bg-card p-7 shadow-sm transition hover:-translate-y-1 hover:border-blue-500/50 hover:shadow-xl sm:p-9">
+                <div className="absolute -right-8 -top-8 size-48 rounded-full bg-blue-500/10 blur-2xl transition group-hover:bg-blue-500/20" />
+                <p className="relative text-sm font-semibold text-blue-700 dark:text-blue-300">RESTAURANT POS</p>
+                <h3 className="relative mt-3 text-2xl font-bold">Keep service moving.</h3>
+                <p className="relative mt-2 max-w-md text-foreground/70">Explore the working restaurant workspace for orders, kitchen tickets, menu, reports and settings.</p>
+                <span className="relative mt-7 inline-flex items-center gap-2 rounded-full bg-blue-700 px-4 py-2.5 text-sm font-semibold text-white">Open POS demo <ArrowRight className="size-4" /></span>
+              </Link>
+              <Link href="/demos/dashboard" className="group relative overflow-hidden rounded-3xl border border-border bg-card p-7 shadow-sm transition hover:-translate-y-1 hover:border-blue-500/50 hover:shadow-xl sm:p-9">
+                <div className="absolute -right-8 -top-8 size-48 rounded-full bg-amber-500/10 blur-2xl transition group-hover:bg-amber-500/20" />
+                <p className="relative text-sm font-semibold text-amber-700 dark:text-amber-300">BUSINESS DASHBOARD</p>
+                <h3 className="relative mt-3 text-2xl font-bold">Read your business at a glance.</h3>
+                <p className="relative mt-2 max-w-md text-foreground/70">Explore revenue trends, sales activity, inventory health and report exports using sample data.</p>
+                <span className="relative mt-7 inline-flex items-center gap-2 rounded-full bg-amber-700 px-4 py-2.5 text-sm font-semibold text-white">Open dashboard demo <ArrowRight className="size-4" /></span>
+              </Link>
             </div>
           </div>
         </section>

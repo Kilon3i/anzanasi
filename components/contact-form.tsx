@@ -1,39 +1,46 @@
 'use client'
 
-import type { FormEvent } from 'react'
-import { Mail } from 'lucide-react'
-import { CONTACT_EMAIL } from '@/lib/contact'
+import { useState, type FormEvent } from 'react'
+import { CheckCircle2, LoaderCircle, Send } from 'lucide-react'
 
 export function ContactForm() {
-  const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
+  const [status, setStatus] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle')
+
+  const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault()
+    if (status === 'sending') return
 
-    const formData = new FormData(event.currentTarget)
-    const name = String(formData.get('name') ?? '').trim()
-    const email = String(formData.get('email') ?? '').trim()
-    const phone = String(formData.get('phone') ?? '').trim()
-    const subject = String(formData.get('subject') ?? '').trim()
-    const message = String(formData.get('message') ?? '').trim()
-    const body = [
-      `Name: ${name}`,
-      `Email: ${email}`,
-      phone ? `Phone: ${phone}` : '',
-      '',
-      message,
-    ].filter(Boolean).join('\n')
-    const mailtoUrl = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
+    const form = event.currentTarget
+    const formData = new FormData(form)
+    setStatus('sending')
 
-    window.location.href = mailtoUrl
+    try {
+      const response = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(Object.fromEntries(formData.entries())),
+      })
+
+      if (!response.ok) throw new Error('Could not send your message')
+      form.reset()
+      setStatus('sent')
+    } catch {
+      setStatus('error')
+    }
   }
 
   return (
     <div className="rounded-2xl border border-border bg-card/80 p-6 shadow-xl shadow-blue-950/5 backdrop-blur-md sm:p-8">
       <h2 className="mb-2 text-2xl font-semibold">Send us a message</h2>
       <p className="mb-6 text-sm text-foreground/65">
-        Your email app will open with your details filled in. Review and send the message from there.
+        Share a few details and we&apos;ll reply by email.
       </p>
 
       <form onSubmit={handleSubmit} className="space-y-5">
+        <div className="absolute -left-[10000px]" aria-hidden="true">
+          <label htmlFor="contact-company">Leave this field empty</label>
+          <input id="contact-company" name="company" tabIndex={-1} autoComplete="off" />
+        </div>
         <div className="grid gap-5 sm:grid-cols-2">
           <div className="space-y-2">
             <label htmlFor="contact-name" className="text-sm font-medium">Name</label>
@@ -93,11 +100,16 @@ export function ContactForm() {
 
         <button
           type="submit"
+          disabled={status === 'sending'}
           className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-blue-600 px-5 py-3 font-semibold text-white transition-colors hover:bg-blue-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 sm:w-auto"
         >
-          <Mail className="h-4 w-4" />
-          Continue to email
+          {status === 'sending' ? <LoaderCircle className="h-4 w-4 animate-spin" /> : <Send className="h-4 w-4" />}
+          {status === 'sending' ? 'Sending…' : 'Send message'}
         </button>
+        <p role={status === 'error' ? 'alert' : 'status'} aria-live="polite" className="text-sm text-foreground/70">
+          {status === 'sent' && <span className="inline-flex items-center gap-2 text-emerald-700 dark:text-emerald-400"><CheckCircle2 className="h-4 w-4" /> Message sent. We&apos;ll be in touch soon.</span>}
+          {status === 'error' && 'We couldn’t send that just now. Please try again, or email us directly.'}
+        </p>
       </form>
     </div>
   )

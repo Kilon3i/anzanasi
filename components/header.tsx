@@ -75,6 +75,7 @@ export function Header() {
             {sectionLink('about', 'text-foreground/70 hover:text-foreground transition-colors', 'About')}
             {sectionLink('services', 'text-foreground/70 hover:text-foreground transition-colors', 'Services')}
             {sectionLink('projects', 'text-foreground/70 hover:text-foreground transition-colors', 'Projects')}
+            <Link href="/demos" className="text-foreground/70 transition-colors hover:text-foreground">Demos</Link>
             <Link href="/contact" className="text-foreground/70 hover:text-foreground transition-colors">
               <b>Contact Us</b>
             </Link>
@@ -111,6 +112,7 @@ export function Header() {
             {sectionLink('about', 'text-left px-2 py-2 text-foreground/70 hover:text-foreground transition-colors', 'About')}
             {sectionLink('services', 'text-left px-2 py-2 text-foreground/70 hover:text-foreground transition-colors', 'Services')}
             {sectionLink('projects', 'text-left px-2 py-2 text-foreground/70 hover:text-foreground transition-colors', 'Projects')}
+            <Link href="/demos" onClick={() => setMobileMenuOpen(false)} className="px-2 py-2 text-foreground/70 transition-colors hover:text-foreground">Demos</Link>
             <Link
               href="/contact"
               onClick={() => setMobileMenuOpen(false)}

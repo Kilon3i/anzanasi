@@ -1,11 +1,15 @@
 "use client"
 
 import { useState } from "react"
+import { usePathname } from "next/navigation"
 import { MessageCircle, Phone, X, Headset } from "lucide-react"
 import { CONTACT_PHONE, getWhatsAppUrl } from "@/lib/contact"
 
 export function WhatsAppButton() {
   const [isOpen, setIsOpen] = useState(false)
+  const pathname = usePathname()
+
+  if (pathname === "/demos/pos" || pathname === "/demos/dashboard") return null
 
   const whatsappUrl = getWhatsAppUrl("Hello Anzanasi, I'd like to discuss a project.")
   const phoneUrl = `tel:${CONTACT_PHONE}`

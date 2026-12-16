@@ -36,6 +36,7 @@ const demos = [
     accent: 'from-blue-500/20 via-indigo-500/10 to-violet-500/20',
     iconColor: 'text-blue-600 dark:text-blue-300',
     badge: 'Orders · Kitchen · Menu · Reports',
+    screenNote: 'Larger screen required · Best on desktop or tablet',
     sites: undefined,
   },
   {
@@ -80,6 +81,12 @@ export default function DemosPage() {
                     <p className="text-xs font-bold uppercase tracking-[0.18em] text-foreground/55">{demo.label}</p>
                     <h2 className="mt-3 text-2xl font-bold tracking-tight sm:text-3xl">{demo.title}</h2>
                     <p className="mt-3 max-w-xl leading-relaxed text-foreground/70">{demo.description}</p>
+                    {'screenNote' in demo && demo.screenNote && (
+                      <p className="mt-4 inline-flex items-center gap-2 rounded-lg border border-amber-500/25 bg-amber-500/10 px-3 py-2 text-sm font-medium text-amber-800 dark:text-amber-200">
+                        <MonitorSmartphone className="size-4 shrink-0" aria-hidden="true" />
+                        {demo.screenNote}
+                      </p>
+                    )}
                     {demo.sites ? (
                       <div className="mt-7 flex flex-wrap gap-2">
                         {demo.sites.map((site) => site.external ? (

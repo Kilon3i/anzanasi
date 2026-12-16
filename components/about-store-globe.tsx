@@ -83,9 +83,9 @@ export function AboutStoreGlobe() {
     document.addEventListener('visibilitychange', scheduleDraw)
     const themeObserver = new MutationObserver(scheduleDraw)
     themeObserver.observe(document.documentElement, { attributes: true, attributeFilter: ['class'] })
-    resize()
 
     const draw = () => {
+      animationFrame = 0
       const bounds = canvas.getBoundingClientRect()
       const centerX = width * 0.52
       const radius = Math.min(width * 0.48, height * 1.05)
@@ -114,8 +114,8 @@ export function AboutStoreGlobe() {
         const displacement = distance > 0 ? influence * 11 : 0
 
         return {
-          x: x + (influence > 0 ? (dx / distance) * displacement : 0),
-          y: y + (influence > 0 ? (dy / distance) * displacement : 0),
+          x: x + (influence > 0 && distance > 0 ? (dx / distance) * displacement : 0),
+          y: y + (influence > 0 && distance > 0 ? (dy / distance) * displacement : 0),
           influence,
           pointerDistance: distance,
         }
@@ -213,6 +213,7 @@ export function AboutStoreGlobe() {
 
     }
 
+    resize()
     scheduleDraw()
 
     return () => {

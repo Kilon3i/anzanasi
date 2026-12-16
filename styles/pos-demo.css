@@ -3282,8 +3282,10 @@
 .pos-demo-banner{position:sticky;top:0;z-index:80;display:flex;min-height:44px;align-items:center;justify-content:space-between;gap:16px;padding:0 20px;border-bottom:1px solid #e5e7df;color:#657064;background:#fffefa;font-size:11px}
 .pos-demo-banner a,.pos-app-shell .preview-label{color:inherit;text-decoration:none}
 .pos-demo-banner a{display:inline-flex;align-items:center;gap:7px;font-weight:700}
+.pos-screen-notice{display:flex;align-items:center;justify-content:center;gap:9px;padding:10px 16px;border-bottom:1px solid #f3d38b;color:#704e08;background:#fff7e2;font-size:12px;text-align:center}
+.pos-screen-notice strong{font-weight:800}
 .pos-app-shell{min-height:calc(100vh - 44px)}
 .pos-app-shell .app-sidebar{top:44px;height:calc(100vh - 44px)}
-@media(max-width:760px){.pos-demo-banner{min-height:42px;padding:0 14px;font-size:10px}.pos-app-shell{min-height:calc(100vh - 42px)}.pos-app-shell .app-sidebar{top:42px;height:calc(100vh - 42px)}}
+@media(max-width:760px){.pos-demo-banner{min-height:42px;padding:0 14px;font-size:10px}.pos-screen-notice{justify-content:flex-start;font-size:11px;text-align:left}.pos-app-shell{min-height:calc(100vh - 42px)}.pos-app-shell .app-sidebar{top:42px;height:calc(100vh - 42px)}}
 
 body:has(.pos-demo-page) nextjs-portal{display:none!important}

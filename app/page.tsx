@@ -104,6 +104,7 @@ export default function Home() {
                   </p>
                 </Reveal>
               </div>
+
             </div>
           </section>
         </MapAboutLayoutGroup>

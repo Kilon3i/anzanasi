@@ -29,7 +29,7 @@ export default function Home() {
         <MeshBackground />
         <Header />
 
-        {/* Hero Section */}
+        {/* Hero Section adding this for tests*/}
         <section id="hero" className="relative min-h-[90vh] flex items-center justify-center px-4 py-20 overflow-hidden">
           <div className="absolute top-20 left-1/2 -translate-x-1/2 w-96 h-96 bg-blue-500/20 rounded-full blur-3xl pointer-events-none animate-pulse" />
           <div className="absolute bottom-0 right-0 w-96 h-96 bg-cyan-500/20 rounded-full blur-3xl pointer-events-none" />

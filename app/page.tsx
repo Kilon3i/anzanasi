@@ -184,8 +184,8 @@ export default function Home() {
                 <h3 className="relative mt-3 text-2xl font-bold">Two live online stores.</h3>
                 <p className="relative mt-2 max-w-md text-foreground/70">Explore the KejaFit and Classic Auto Spares shopping experiences.</p>
                 <div className="relative mt-7 flex flex-wrap gap-2">
-                  <a href="https://kejafit.com" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full bg-emerald-700 px-4 py-2.5 text-sm font-semibold text-white">KejaFit <ArrowRight className="size-4" /></a>
-                  <a href="https://classicautospares.co.ke" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-border px-4 py-2.5 text-sm font-semibold">Classic Auto Spares <ArrowRight className="size-4" /></a>
+                  <a href="https://kejafit.com" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-xl bg-emerald-700 px-4 py-2.5 text-sm font-semibold text-white">KejaFit <ArrowRight className="size-4" /></a>
+                  <a href="https://classicautospares.co.ke" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-xl border border-border px-4 py-2.5 text-sm font-semibold">Classic Auto Spares <ArrowRight className="size-4" /></a>
                 </div>
               </article>
               <Link href="/demos/pos" className="group relative overflow-hidden rounded-3xl border border-border bg-card p-7 shadow-sm transition hover:-translate-y-1 hover:border-blue-500/50 hover:shadow-xl sm:p-9">
@@ -193,14 +193,14 @@ export default function Home() {
                 <p className="relative text-sm font-semibold text-blue-700 dark:text-blue-300">RESTAURANT POS</p>
                 <h3 className="relative mt-3 text-2xl font-bold">Keep service moving.</h3>
                 <p className="relative mt-2 max-w-md text-foreground/70">Explore the working restaurant workspace for orders, kitchen tickets, menu, reports and settings.</p>
-                <span className="relative mt-7 inline-flex items-center gap-2 rounded-full bg-blue-700 px-4 py-2.5 text-sm font-semibold text-white">Open POS demo <ArrowRight className="size-4" /></span>
+                <span className="relative mt-7 inline-flex items-center gap-2 rounded-xl bg-blue-700 px-4 py-2.5 text-sm font-semibold text-white">Open POS demo <ArrowRight className="size-4" /></span>
               </Link>
               <Link href="/demos/dashboard" className="group relative overflow-hidden rounded-3xl border border-border bg-card p-7 shadow-sm transition hover:-translate-y-1 hover:border-blue-500/50 hover:shadow-xl sm:p-9">
                 <div className="absolute -right-8 -top-8 size-48 rounded-full bg-amber-500/10 blur-2xl transition group-hover:bg-amber-500/20" />
                 <p className="relative text-sm font-semibold text-amber-700 dark:text-amber-300">BUSINESS DASHBOARD</p>
                 <h3 className="relative mt-3 text-2xl font-bold">Read your business at a glance.</h3>
                 <p className="relative mt-2 max-w-md text-foreground/70">Explore revenue trends, sales activity, inventory health and report exports using sample data.</p>
-                <span className="relative mt-7 inline-flex items-center gap-2 rounded-full bg-amber-700 px-4 py-2.5 text-sm font-semibold text-white">Open dashboard demo <ArrowRight className="size-4" /></span>
+                <span className="relative mt-7 inline-flex items-center gap-2 rounded-xl bg-amber-700 px-4 py-2.5 text-sm font-semibold text-white">Open dashboard demo <ArrowRight className="size-4" /></span>
               </Link>
             </div>
           </div>

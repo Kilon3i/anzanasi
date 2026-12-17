@@ -190,7 +190,7 @@ export default function Home() {
               </article>
               <Link href="/demos/pos" className="group relative overflow-hidden rounded-3xl border border-border bg-card p-7 shadow-sm transition hover:-translate-y-1 hover:border-blue-500/50 hover:shadow-xl sm:p-9">
                 <div className="absolute -right-8 -top-8 size-48 rounded-full bg-blue-500/10 blur-2xl transition group-hover:bg-blue-500/20" />
-                <p className="relative text-sm font-semibold text-blue-700 dark:text-blue-300">RESTAURANT POS</p>
+                <p className="relative text-sm font-semibold text-blue-700 dark:text-blue-300">RESTAURANT POS (Point of Sale)</p>
                 <h3 className="relative mt-3 text-2xl font-bold">Keep service moving.</h3>
                 <p className="relative mt-2 max-w-md text-foreground/70">Explore the working restaurant workspace for orders, kitchen tickets, menu, reports and settings.</p>
                 <span className="relative mt-7 inline-flex items-center gap-2 rounded-xl bg-blue-700 px-4 py-2.5 text-sm font-semibold text-white">Open POS demo <ArrowRight className="size-4" /></span>
